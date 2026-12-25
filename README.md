@@ -1,20 +1,27 @@
-# disable-0001
+# Reactive Systems SL: RestocksAIO, HYPEIBIZA and Barcodes.gg
 
-Sneaker resale tooling, Ibiza sneaker deals and barcode lookup.
+We make three products for people who buy, sell or build software for sneakers.
 
-| Project | What it is | Live |
+| Product | What it does | Site |
 | --- | --- | --- |
-| RestocksAIO | Windows desktop and web app for professional sneaker and streetwear resellers: one inventory and listing workflow across StockX, Alias/GOAT, POIZON, KLEKT and other resale marketplaces. | [restock.gg](https://restock.gg) · [docs](https://docs.restock.gg) |
-| HYPEIBIZA | Sneaker and streetwear deal site for Ibiza, in English and Spanish. | [hypeibiza.com](https://hypeibiza.com) |
-| Barcodes.GG | Sneaker barcode and style-code lookup API: EAN/UPC to product, style code to product, reverse lookup and images. | [barcodes.gg](https://barcodes.gg) |
+| **RestocksAIO** | Software for resellers on Windows, Mac and phone: one inventory, listings, prices and sales across StockX, Alias (GOAT), eBay, Vinted and other marketplaces. | [restock.gg](https://restock.gg) · [docs](https://docs.restock.gg) |
+| **HYPEIBIZA** | A price comparison site for sneakers in Europe, with price studies and open data. | [hypeibiza.com](https://hypeibiza.com) |
+| **Barcodes.gg** | An API and an MCP server for sneaker barcodes (UPC, EAN, GTIN), style codes and resale prices per size. | [barcodes.gg](https://barcodes.gg) |
 
-These three products are closed-source and their repositories are private. This profile exists to link the
-public websites to the person and the projects that build them.
+## Open data
 
-## Open source
+- [sneaker-price-data](https://github.com/disable-0001/sneaker-price-data): real Black Friday discounts, price gaps between shops and resale premiums in Europe, as CSV. Also on [Zenodo](https://doi.org/10.5281/zenodo.25612021) and [Kaggle](https://www.kaggle.com/datasets/reactivesystemssl/sneaker-prices-europe).
+- [sneaker-marketplace-fees](https://github.com/disable-0001/sneaker-marketplace-fees): what a seller keeps on StockX, GOAT (Alias), eBay, POIZON and WeTheNew, for seven countries. Also on [Zenodo](https://doi.org/10.5281/zenodo.25630286) and [Kaggle](https://www.kaggle.com/datasets/reactivesystemssl/stockx-goat-ebay-seller-fees-payouts).
+- Sneaker style codes with brand and colorway: [Zenodo](https://doi.org/10.5281/zenodo.25630266) and [Kaggle](https://www.kaggle.com/datasets/reactivesystemssl/sneaker-style-codes).
 
-- [OrModelSelector](https://github.com/disable-0001/OrModelSelector) — terminal picker for OmniRoute model profiles
+## For developers
+
+- [sneaker-price-api](https://github.com/disable-0001/sneaker-price-api): StockX, GOAT (Alias) and eBay prices per size by SKU or barcode, with examples in cURL, Python and Node.js.
+- [barcodes-gg-mcp](https://github.com/disable-0001/barcodes-gg-mcp): free MCP server for barcode and style-code lookup in Claude, ChatGPT, Cursor and VS Code.
+- [OrModelSelector](https://github.com/disable-0001/OrModelSelector): terminal picker for OmniRoute model profiles.
+
+The source of the three products is private.
 
 ## Contact
 
-Business and partnership enquiries: [hello@restock.gg](mailto:hello@restock.gg)
+[hello@restock.gg](mailto:hello@restock.gg)
