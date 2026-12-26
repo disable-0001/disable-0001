@@ -25,8 +25,10 @@ We make three products for people who buy, sell or build software for sneakers.
 ## For developers
 
 - [sneaker-price-api](https://github.com/disable-0001/sneaker-price-api): StockX, GOAT (Alias) and eBay prices per size by SKU or barcode, with examples in cURL, Python and Node.js.
+- [stockx-goat-price-compare](https://github.com/disable-0001/stockx-goat-price-compare): StockX and GOAT prices side by side for each size, for one SKU or a list.
 - [barcodes-gg-mcp](https://github.com/disable-0001/barcodes-gg-mcp): free MCP server for barcode and style-code lookup in Claude, ChatGPT, Cursor and VS Code.
 - [ebay-sold-prices-api](https://github.com/disable-0001/ebay-sold-prices-api): prices of completed eBay sales on 16 eBay sites, as an API and an MCP tool.
+- [ebay-sold-prices-mcp-server](https://github.com/disable-0001/ebay-sold-prices-mcp-server): the set-up files and real answers for eBay sold prices in Claude, ChatGPT, Codex, Cursor and VS Code.
 - Clients for the Barcodes.gg API (barcode lookup, prices per size, eBay sold prices): [Python](https://github.com/disable-0001/barcodes-gg-python), [Ruby](https://github.com/disable-0001/barcodes-gg-ruby) ([gem](https://rubygems.org/gems/barcodes-gg)), [Rust](https://github.com/disable-0001/barcodes-gg-rust) ([crate](https://crates.io/crates/barcodes-gg)), [Dart and Flutter](https://github.com/disable-0001/barcodes-gg-dart) ([pub.dev](https://pub.dev/packages/barcodes_gg)), [Go](https://github.com/disable-0001/barcodes-gg-go), [PHP](https://github.com/disable-0001/barcodes-gg-php) and [TypeScript](https://github.com/Murked/barcodes-js-sdk).
 - [barcode-validator](https://github.com/disable-0001/barcode-validator): checks UPC, EAN and GTIN codes in JavaScript.
 - [sneaker-box-label-reader](https://github.com/disable-0001/sneaker-box-label-reader): reads the barcode, style code, size and country from the text of a sneaker box label, with the style code formats of 15 brands.
