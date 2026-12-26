@@ -22,7 +22,7 @@ All tools are on [disable-0001.github.io](https://disable-0001.github.io/). They
 - [Sneaker listing text generator](https://disable-0001.github.io/sneaker-listing-text/): a title and a description for Vinted, Wallapop or eBay in eight languages.
 - [Vinted fee calculator](https://disable-0001.github.io/vinted-fee-calculator/): what the buyer pays and what you get, 26 countries (EN, FR, DE, IT, ES, NL, PL, PT).
 - [Do these sneakers resell above retail?](https://disable-0001.github.io/sneaker-resale-data/): StockX asks against the retail price by brand, model and size (EN, DE, FR, ES).
-- [What does the barcode on a shoe box mean?](https://disable-0001.github.io/sneaker-box-label-reader/): reads the text of a box label (EN, DE, FR, ES, ID).
+- [What does the barcode on a shoe box mean?](https://disable-0001.github.io/sneaker-box-label-reader/): reads the text of a box label (EN, DE, FR, ES, IT, PT, NL, PL, ID).
 - [Sneaker price API costs](https://disable-0001.github.io/sneaker-price-api/): the monthly plan at five APIs with StockX and GOAT prices (EN, ES, DE).
 - [eBay sold prices API](https://disable-0001.github.io/ebay-sold-prices-api/): compares the routes and builds the request (EN, DE).
 - [Tiendas de zapatillas](https://disable-0001.github.io/tiendas-zapatillas-envio-devoluciones/): delivery costs of Spanish shops, also for the islands (ES, EN).
