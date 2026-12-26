@@ -26,6 +26,7 @@ We make three products for people who buy, sell or build software for sneakers.
 - [sneaker-price-api](https://github.com/disable-0001/sneaker-price-api): StockX, GOAT (Alias) and eBay prices per size by SKU or barcode, with examples in cURL, Python and Node.js.
 - [barcodes-gg-mcp](https://github.com/disable-0001/barcodes-gg-mcp): free MCP server for barcode and style-code lookup in Claude, ChatGPT, Cursor and VS Code.
 - [ebay-sold-prices-api](https://github.com/disable-0001/ebay-sold-prices-api): prices of completed eBay sales on 16 eBay sites, as an API and an MCP tool.
+- [barcodes-gg-go](https://github.com/disable-0001/barcodes-gg-go) and [barcodes-gg-php](https://github.com/disable-0001/barcodes-gg-php): Go and PHP clients for barcode lookup, prices per size and eBay sold prices.
 - [barcode-validator](https://github.com/disable-0001/barcode-validator): checks UPC, EAN and GTIN codes in JavaScript.
 - [sneaker-box-label-reader](https://github.com/disable-0001/sneaker-box-label-reader): reads the barcode, style code, size and country from the text of a sneaker box label, with the style code formats of 15 brands.
 - [hypeibiza-mcp](https://github.com/disable-0001/hypeibiza-mcp): free MCP server for sneaker prices, deals and size conversion in Europe.
