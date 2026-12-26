@@ -15,6 +15,7 @@ All tools are on [disable-0001.github.io](https://disable-0001.github.io/). They
 - [Size converter](https://disable-0001.github.io/sneaker-size-charts/): the same sneaker size at 15 brands (EN, ES, FR, DE).
 - [Real discount calculator](https://disable-0001.github.io/real-discount-checker/): a sale price against the earlier prices (EN, ES, PT, FR, DE).
 - [StockX, GOAT, eBay or WeTheNew](https://disable-0001.github.io/sneaker-marketplace-fees/): which one pays the seller more (EN, DE, FR, ES, IT, NL).
+- [Vinted fee calculator](https://disable-0001.github.io/vinted-fee-calculator/): what the buyer pays and what you get, 26 countries (EN, FR, DE, IT, ES, NL, PL, PT).
 - [What does the barcode on a shoe box mean?](https://disable-0001.github.io/sneaker-box-label-reader/): reads the text of a box label (EN, DE, FR, ES, ID).
 - [Sneaker price API costs](https://disable-0001.github.io/sneaker-price-api/): the monthly plan at five APIs with StockX and GOAT prices (EN, ES, DE).
 - [eBay sold prices API](https://disable-0001.github.io/ebay-sold-prices-api/): compares the routes and builds the request (EN, DE).
