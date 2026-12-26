@@ -25,7 +25,7 @@ All tools are on [disable-0001.github.io](https://disable-0001.github.io/). They
 - [What does the barcode on a shoe box mean?](https://disable-0001.github.io/sneaker-box-label-reader/): reads the text of a box label (EN, DE, FR, ES, ID).
 - [Sneaker price API costs](https://disable-0001.github.io/sneaker-price-api/): the monthly plan at five APIs with StockX and GOAT prices (EN, ES, DE).
 - [eBay sold prices API](https://disable-0001.github.io/ebay-sold-prices-api/): compares the routes and builds the request (EN, DE).
-- [Tiendas de zapatillas](https://disable-0001.github.io/tiendas-zapatillas-envio-devoluciones/): delivery costs of Spanish shops, also for the islands (ES).
+- [Tiendas de zapatillas](https://disable-0001.github.io/tiendas-zapatillas-envio-devoluciones/): delivery costs of Spanish shops, also for the islands (ES, EN).
 
 ## Open data
 
