@@ -20,6 +20,7 @@ We make three products for people who buy, sell or build software for sneakers.
 ## For resellers
 
 - [reseller-inventory-tracker](https://github.com/disable-0001/reseller-inventory-tracker): free spreadsheet for Google Sheets and Excel with payout, profit and ROI per pair.
+- [vat-margin-scheme-calculator](https://github.com/disable-0001/vat-margin-scheme-calculator): VAT under the EU margin scheme (Differenzbesteuerung, REBU, TVA sur la marge) for one item or a CSV list.
 
 ## For developers
 
