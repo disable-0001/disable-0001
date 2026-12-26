@@ -14,6 +14,7 @@ We make three products for people who buy, sell or build software for sneakers.
 - [sneaker-marketplace-fees](https://github.com/disable-0001/sneaker-marketplace-fees): what a seller keeps on StockX, GOAT (Alias), eBay, POIZON and WeTheNew, for seven countries. Also on [Zenodo](https://doi.org/10.5281/zenodo.25630286) and [Kaggle](https://www.kaggle.com/datasets/reactivesystemssl/stockx-goat-ebay-seller-fees-payouts).
 - [sneaker-resale-data](https://github.com/disable-0001/sneaker-resale-data): three studies of resale prices, and 13,048 style codes with brand and colorway. Also on [Kaggle](https://www.kaggle.com/datasets/reactivesystemssl/sneaker-resale-data).
 - [sneaker-size-charts](https://github.com/disable-0001/sneaker-size-charts): EU, US and UK sizes of 15 brands as CSV and JSON, with a converter script. Also on [Kaggle](https://www.kaggle.com/datasets/reactivesystemssl/sneaker-size-charts).
+- [tiendas-zapatillas-envio-devoluciones](https://github.com/disable-0001/tiendas-zapatillas-envio-devoluciones): delivery costs, returns and delivery to the Balearic and Canary Islands of 71 sneaker shops in Spain. Also on [Kaggle](https://www.kaggle.com/datasets/reactivesystemssl/sneaker-shops-spain-delivery-returns).
 - Sneaker style codes with brand and colorway: [Zenodo](https://doi.org/10.5281/zenodo.25630266) and [Kaggle](https://www.kaggle.com/datasets/reactivesystemssl/sneaker-style-codes).
 
 ## For resellers
