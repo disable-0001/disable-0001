@@ -13,7 +13,7 @@ We make three products for people who buy, sell or build software for sneakers.
 All tools are on [disable-0001.github.io](https://disable-0001.github.io/). They need no account.
 
 - [Size converter](https://disable-0001.github.io/sneaker-size-charts/): the same sneaker size at 15 brands (EN, ES, FR, DE).
-- [Real discount calculator](https://disable-0001.github.io/real-discount-checker/): a sale price against the earlier prices (EN, ES, PT, FR, DE).
+- [Real discount calculator](https://disable-0001.github.io/real-discount-checker/): a sale price against the earlier prices (EN, ES, PT, FR, DE, IT, NL).
 - [StockX, GOAT, eBay or WeTheNew](https://disable-0001.github.io/sneaker-marketplace-fees/): which one pays the seller more (EN, DE, FR, ES, IT, NL).
 - [Wait or buy now?](https://disable-0001.github.io/sneaker-price-data/): how often the price of a brand or model falls after 30 and 90 days (EN, ES, FR, DE).
 - [Launch price by model](https://disable-0001.github.io/sneaker-price-data/launch-price/): the US list price of 56 models in 2019 and in 2025 (EN, ES, FR, DE).
@@ -32,7 +32,7 @@ All tools are on [disable-0001.github.io](https://disable-0001.github.io/). They
 - [sneaker-price-data](https://github.com/disable-0001/sneaker-price-data): real Black Friday discounts, price gaps between shops and resale premiums in Europe, as CSV. Also on [Zenodo](https://doi.org/10.5281/zenodo.25612021) and [Kaggle](https://www.kaggle.com/datasets/reactivesystemssl/sneaker-prices-europe).
 - [sneaker-marketplace-fees](https://github.com/disable-0001/sneaker-marketplace-fees): what a seller keeps on StockX, GOAT (Alias), eBay, POIZON and WeTheNew, for seven countries. Also on [Zenodo](https://doi.org/10.5281/zenodo.25630286) and [Kaggle](https://www.kaggle.com/datasets/reactivesystemssl/stockx-goat-ebay-seller-fees-payouts).
 - [sneaker-resale-data](https://github.com/disable-0001/sneaker-resale-data): three studies of resale prices, and 13,048 style codes with brand and colorway. Also on [Kaggle](https://www.kaggle.com/datasets/reactivesystemssl/sneaker-resale-data).
-- [real-discount-checker](https://github.com/disable-0001/real-discount-checker): a [calculator](https://disable-0001.github.io/real-discount-checker/) that compares a sale price with the earlier prices of the product, in five languages.
+- [real-discount-checker](https://github.com/disable-0001/real-discount-checker): a [calculator](https://disable-0001.github.io/real-discount-checker/) that compares a sale price with the earlier prices of the product, in seven languages.
 - [sneaker-size-charts](https://github.com/disable-0001/sneaker-size-charts): EU, US and UK sizes of 15 brands as CSV and JSON, with a [size converter for Google Sheets](https://docs.google.com/spreadsheets/d/1l7Y2Xat-lluNJyuYtg9equNxu0e2G1UEvXO3X_88T2I/copy) and Excel. Also on [Kaggle](https://www.kaggle.com/datasets/reactivesystemssl/sneaker-size-charts).
 - [tiendas-zapatillas-envio-devoluciones](https://github.com/disable-0001/tiendas-zapatillas-envio-devoluciones): delivery costs, returns and delivery to the Balearic and Canary Islands of 71 sneaker shops in Spain. Also on [Kaggle](https://www.kaggle.com/datasets/reactivesystemssl/sneaker-shops-spain-delivery-returns).
 - Sneaker style codes with brand and colorway: [Zenodo](https://doi.org/10.5281/zenodo.25630266) and [Kaggle](https://www.kaggle.com/datasets/reactivesystemssl/sneaker-style-codes).
