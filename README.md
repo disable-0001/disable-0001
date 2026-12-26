@@ -8,6 +8,17 @@ We make three products for people who buy, sell or build software for sneakers.
 | **HYPEIBIZA** | A price comparison site for sneakers in Europe, with price studies and open data. | [hypeibiza.com](https://hypeibiza.com) |
 | **Barcodes.gg** | An API and an MCP server for sneaker barcodes (UPC, EAN, GTIN), style codes and resale prices per size. | [barcodes.gg](https://barcodes.gg) |
 
+## Free tools in the browser
+
+All tools are on [disable-0001.github.io](https://disable-0001.github.io/). They need no account.
+
+- [Size converter](https://disable-0001.github.io/sneaker-size-charts/): the same sneaker size at 15 brands (EN, ES, FR, DE).
+- [Real discount calculator](https://disable-0001.github.io/real-discount-checker/): a sale price against the earlier prices (EN, ES, PT, FR, DE).
+- [StockX, GOAT, eBay or WeTheNew](https://disable-0001.github.io/sneaker-marketplace-fees/): which one pays the seller more (EN, DE, FR, ES, IT, NL).
+- [What does the barcode on a shoe box mean?](https://disable-0001.github.io/sneaker-box-label-reader/): reads the text of a box label (EN, DE, FR, ES, ID).
+- [eBay sold prices API](https://disable-0001.github.io/ebay-sold-prices-api/): compares the routes and builds the request (EN, DE).
+- [Tiendas de zapatillas](https://disable-0001.github.io/tiendas-zapatillas-envio-devoluciones/): delivery costs of Spanish shops, also for the islands (ES).
+
 ## Open data
 
 - [sneaker-price-data](https://github.com/disable-0001/sneaker-price-data): real Black Friday discounts, price gaps between shops and resale premiums in Europe, as CSV. Also on [Zenodo](https://doi.org/10.5281/zenodo.25612021) and [Kaggle](https://www.kaggle.com/datasets/reactivesystemssl/sneaker-prices-europe).
