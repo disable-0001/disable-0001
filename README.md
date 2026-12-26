@@ -16,6 +16,8 @@ All tools are on [disable-0001.github.io](https://disable-0001.github.io/). They
 - [Real discount calculator](https://disable-0001.github.io/real-discount-checker/): a sale price against the earlier prices (EN, ES, PT, FR, DE).
 - [StockX, GOAT, eBay or WeTheNew](https://disable-0001.github.io/sneaker-marketplace-fees/): which one pays the seller more (EN, DE, FR, ES, IT, NL).
 - [Wait or buy now?](https://disable-0001.github.io/sneaker-price-data/): how often the price of a brand or model falls after 30 and 90 days (EN, ES, FR, DE).
+- [Launch price by model](https://disable-0001.github.io/sneaker-price-data/launch-price/): the US list price of 56 models in 2019 and in 2025 (EN, ES, FR, DE).
+- [Which sneaker shop is the cheapest?](https://disable-0001.github.io/sneaker-price-data/cheapest-shop/): how often each shop has the lowest price (EN, ES, FR, DE).
 - [Vinted fee calculator](https://disable-0001.github.io/vinted-fee-calculator/): what the buyer pays and what you get, 26 countries (EN, FR, DE, IT, ES, NL, PL, PT).
 - [Do these sneakers resell above retail?](https://disable-0001.github.io/sneaker-resale-data/): StockX asks against the retail price by brand, model and size (EN, DE, FR, ES).
 - [What does the barcode on a shoe box mean?](https://disable-0001.github.io/sneaker-box-label-reader/): reads the text of a box label (EN, DE, FR, ES, ID).
