@@ -12,12 +12,21 @@ We make three products for people who buy, sell or build software for sneakers.
 
 - [sneaker-price-data](https://github.com/disable-0001/sneaker-price-data): real Black Friday discounts, price gaps between shops and resale premiums in Europe, as CSV. Also on [Zenodo](https://doi.org/10.5281/zenodo.25612021) and [Kaggle](https://www.kaggle.com/datasets/reactivesystemssl/sneaker-prices-europe).
 - [sneaker-marketplace-fees](https://github.com/disable-0001/sneaker-marketplace-fees): what a seller keeps on StockX, GOAT (Alias), eBay, POIZON and WeTheNew, for seven countries. Also on [Zenodo](https://doi.org/10.5281/zenodo.25630286) and [Kaggle](https://www.kaggle.com/datasets/reactivesystemssl/stockx-goat-ebay-seller-fees-payouts).
+- [sneaker-resale-data](https://github.com/disable-0001/sneaker-resale-data): three studies of resale prices, and 13,048 style codes with brand and colorway. Also on [Kaggle](https://www.kaggle.com/datasets/reactivesystemssl/sneaker-resale-data).
+- [sneaker-size-charts](https://github.com/disable-0001/sneaker-size-charts): EU, US and UK sizes of 15 brands as CSV and JSON, with a converter script. Also on [Kaggle](https://www.kaggle.com/datasets/reactivesystemssl/sneaker-size-charts).
 - Sneaker style codes with brand and colorway: [Zenodo](https://doi.org/10.5281/zenodo.25630266) and [Kaggle](https://www.kaggle.com/datasets/reactivesystemssl/sneaker-style-codes).
+
+## For resellers
+
+- [reseller-inventory-tracker](https://github.com/disable-0001/reseller-inventory-tracker): free spreadsheet for Google Sheets and Excel with payout, profit and ROI per pair.
 
 ## For developers
 
 - [sneaker-price-api](https://github.com/disable-0001/sneaker-price-api): StockX, GOAT (Alias) and eBay prices per size by SKU or barcode, with examples in cURL, Python and Node.js.
 - [barcodes-gg-mcp](https://github.com/disable-0001/barcodes-gg-mcp): free MCP server for barcode and style-code lookup in Claude, ChatGPT, Cursor and VS Code.
+- [ebay-sold-prices-api](https://github.com/disable-0001/ebay-sold-prices-api): prices of completed eBay sales on 16 eBay sites, as an API and an MCP tool.
+- [barcode-validator](https://github.com/disable-0001/barcode-validator): checks UPC, EAN and GTIN codes in JavaScript.
+- [hypeibiza-mcp](https://github.com/disable-0001/hypeibiza-mcp): free MCP server for sneaker prices, deals and size conversion in Europe.
 - [OrModelSelector](https://github.com/disable-0001/OrModelSelector): terminal picker for OmniRoute model profiles.
 
 The source of the three products is private.
